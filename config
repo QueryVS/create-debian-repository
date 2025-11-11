@@ -1,0 +1,3 @@
+apache_path="/var/www/html"
+repo_path="localrepo/00_downloaded_deb"
+server_ip="127.0.0.1"
